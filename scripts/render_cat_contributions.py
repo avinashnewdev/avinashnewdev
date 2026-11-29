@@ -30,18 +30,15 @@ def fetch_levels():
             by_date[item[0]] = int(item[1])
         else:
             by_date[item[3]] = int(item[2])
-    end = date.today()
+    today = date.today()
+    end = today + timedelta(days=(5 - today.weekday()) % 7)
     start = end - timedelta(days=370)
     levels = []
     day = start
     while day <= end:
         levels.append(by_date.get(day.isoformat(), 0))
         day += timedelta(days=1)
-    # Align the first date to Sunday and keep a 53-column calendar.
-    leading = (start.weekday() + 1) % 7
-    levels = [0] * leading + levels
-    levels = (levels + [0] * (WEEKS * DAYS))[:WEEKS * DAYS]
-    return levels
+    return (levels + [0] * (WEEKS * DAYS))[:WEEKS * DAYS]
 
 def build_svg(levels):
     parts = [
