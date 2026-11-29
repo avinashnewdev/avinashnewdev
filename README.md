@@ -75,7 +75,7 @@ I'm Avinash, an independent developer who enjoys turning ideas into practical so
 ## / CONTRIBUTION ACTIVITY
 
 <p align="center">
-  <img src="assets/contribution-cat.svg?v=1" alt="REDLINE animated cat walking across my GitHub contribution calendar" width="100%">
+  <img src="assets/contribution-cat.svg?v=2" alt="REDLINE animated cat walking across my GitHub contribution calendar" width="100%">
 </p>
 
 <p align="center"><sub>REAL CONTRIBUTIONS · RED / BLACK / WHITE · CAT MODE</sub></p>
