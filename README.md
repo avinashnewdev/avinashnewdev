@@ -65,7 +65,7 @@ I'm Avinash, an independent developer who enjoys turning ideas into practical so
 ## / CONTRIBUTION ACTIVITY
 
 <p align="center">
-  <img src="assets/cat-contribution.svg" alt="Animated red and white cat running across my GitHub contribution calendar" width="100%">
+  <img src="assets/contribution-cat.svg" alt="Animated red and white cat running across my GitHub contribution calendar" width="100%">
 </p>
 
 <p align="center"><sub>A little cat running through my real GitHub contribution activity — refreshed automatically every day.</sub></p>
