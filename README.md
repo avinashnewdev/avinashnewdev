@@ -72,6 +72,16 @@ I'm Avinash, an independent developer who enjoys turning ideas into practical so
 
 <p align="center"><img src="assets/redline-divider.svg" width="100%" alt="Animated red divider"></p>
 
+## / CONTRIBUTION ACTIVITY
+
+<p align="center">
+  <img src="assets/contribution-cat.svg?v=1" alt="REDLINE animated cat walking across my GitHub contribution calendar" width="100%">
+</p>
+
+<p align="center"><sub>REAL CONTRIBUTIONS · RED / BLACK / WHITE · CAT MODE</sub></p>
+
+<p align="center"><img src="assets/redline-divider.svg" width="100%" alt="Animated red divider"></p>
+
 ## / GITHUB ACTIVITY
 
 <p align="center">
