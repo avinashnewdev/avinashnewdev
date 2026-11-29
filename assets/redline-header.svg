@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+  <title id="title">Avinash Jadhav — Developer</title>
+  <desc id="desc">Minimal black, white and red animated developer identity banner.</desc>
+  <defs>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="248" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="250" fill="#080808"/>
+    <path d="M0 205H1000" stroke="#242424" stroke-width="1"/>
+    <path d="M42 35V215" stroke="#e32636" stroke-width="3"/>
+    <path d="M68 35H958" stroke="#282828" stroke-width="1"/>
+    <text x="72" y="72" fill="#e32636" font-family="monospace" font-size="13" letter-spacing="4">INDEPENDENT DEVELOPER / INDIA</text>
+    <text x="68" y="143" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="800" letter-spacing="-2">AVINASH JADHAV</text>
+    <rect x="72" y="164" width="9" height="25" fill="#e32636">
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.42;0.5;0.92;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="96" y="183" fill="#bdbdbd" font-family="monospace" font-size="15" letter-spacing="2">BUILD  /  BREAK  /  IMPROVE</text>
+    <text x="72" y="228" fill="#777777" font-family="monospace" font-size="10" letter-spacing="2">SOFTWARE · OPEN SOURCE · CREATIVE ENGINEERING</text>
+    <g opacity=".9">
+      <path d="M865 60h65v65h-65z" fill="none" stroke="#383838"/>
+      <path d="M878 92h39" stroke="#e32636" stroke-width="3">
+        <animate attributeName="x1" values="878;908;878" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="917;878;917" dur="3s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="897" cy="92" r="4" fill="#e32636">
+        <animate attributeName="cx" values="878;917;878" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <text x="897" y="151" fill="#777" text-anchor="middle" font-family="monospace" font-size="9" letter-spacing="2">REDLINE</text>
+    </g>
+    <rect x="1" y="1" width="998" height="248" rx="12" fill="none" stroke="#333" stroke-width="1"/>
+    <rect x="-120" y="1" width="90" height="248" fill="#e32636" opacity=".08">
+      <animate attributeName="x" values="-120;1100" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
