@@ -1,0 +1,30 @@
+name: Update REDLINE Cat Contributions
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 0 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate contribution cat
+        run: python scripts/generate_contribution_cat.py
+
+      - name: Commit updated contribution graphic
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update REDLINE cat contribution activity"
+          file_pattern: assets/contribution-cat.svg
