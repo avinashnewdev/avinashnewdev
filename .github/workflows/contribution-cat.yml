@@ -4,6 +4,10 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "17 0 * * *"
+  push:
+    paths:
+      - "scripts/generate_contribution_cat.py"
+      - ".github/workflows/contribution-cat.yml"
 
 permissions:
   contents: write
