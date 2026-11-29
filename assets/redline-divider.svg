@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="18" viewBox="0 0 1000 18" role="img" aria-label="Redline animated section divider">
+  <rect x="0" y="8" width="1000" height="1" fill="#292929"/>
+  <rect x="0" y="7" width="115" height="3" rx="1" fill="#E32636">
+    <animate attributeName="x" values="-115;1000" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="0" cy="8.5" r="3" fill="#FFFFFF" opacity=".75">
+    <animate attributeName="cx" values="-115;1000" dur="4.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>
