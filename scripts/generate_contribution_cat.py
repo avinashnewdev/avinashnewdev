@@ -31,11 +31,12 @@ def fetch_contributions():
     return {entry["date"]: max(0, min(4, int(entry.get("level", 0)))) for entry in entries}
 
 def cat_svg():
-    # The cat follows a continuous left-right / right-left route across the 53 x 7 calendar.
+    # The cat walks vertically: top-to-bottom in one column, then bottom-to-top in the next.
+    # This makes the visible movement predominantly up/down rather than left/right.
     points = []
-    for row in range(ROWS):
-        cols = range(COLS) if row % 2 == 0 else range(COLS - 1, -1, -1)
-        for col in cols:
+    for col in range(COLS):
+        rows = range(ROWS) if col % 2 == 0 else range(ROWS - 1, -1, -1)
+        for row in rows:
             x = LEFT + col * STEP + CELL / 2
             y = TOP + row * STEP + CELL / 2
             points.append((x, y))
