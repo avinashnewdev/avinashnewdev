@@ -19,6 +19,8 @@
 
 ---
 
+<p align="center"><img src="assets/redline-divider.svg" width="100%" alt="Animated red divider"></p>
+
 ## / ABOUT
 
 I'm Avinash, an independent developer who enjoys turning ideas into practical software. I work across web technologies and Python, with a strong interest in media players, IPTV tooling, search experiences, automation and polished user interfaces.
@@ -28,6 +30,8 @@ I'm Avinash, an independent developer who enjoys turning ideas into practical so
 - **Interested in:** Media playback, web apps, UI/UX, search systems and automation
 - **My approach:** Build. Test. Improve. Repeat.
 - **Open to:** Useful collaborations, feedback and learning
+
+<p align="center"><img src="assets/redline-divider.svg" width="100%" alt="Animated red divider"></p>
 
 ## / TECH STACK
 
@@ -41,6 +45,8 @@ I'm Avinash, an independent developer who enjoys turning ideas into practical so
   <img src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=E32636" alt="GitHub">
 </p>
 
+<p align="center"><img src="assets/redline-divider.svg" width="100%" alt="Animated red divider"></p>
+
 ## / SELECTED PROJECTS
 
 | PROJECT | WHAT IT DOES |
@@ -53,6 +59,8 @@ I'm Avinash, an independent developer who enjoys turning ideas into practical so
 <p align="center">
   <a href="https://github.com/avinashnewdev?tab=repositories"><strong>VIEW ALL REPOSITORIES ↗</strong></a>
 </p>
+
+<p align="center"><img src="assets/redline-divider.svg" width="100%" alt="Animated red divider"></p>
 
 ## / GITHUB ACTIVITY
 
