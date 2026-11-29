@@ -77,10 +77,18 @@ def render(levels):
             level = levels.get(day.isoformat(), 0)
             x = LEFT + col * STEP
             y = TOP + row * STEP
+            # Active contribution cells gently pulse in their own red shade.
+            # Different delays keep the fading soft and unsynchronized, not like a flash.
+            pulse = (
+                f'<animate attributeName="opacity" values="0.62;1;0.62" '
+                f'dur="{4.2 + ((col * 7 + row) % 9) * 0.22:.2f}s" '
+                f'begin="-{((col * 7 + row) % 13) * 0.31:.2f}s" repeatCount="indefinite"/>'
+                if level > 0 else ""
+            )
             cells.append(
                 f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2" '
                 f'fill="{PALETTE[level]}" stroke="#2a2a2a" stroke-width=".35">'
-                f'<title>{day.isoformat()}: contribution level {level}</title></rect>'
+                f'{pulse}<title>{day.isoformat()}: contribution level {level}</title></rect>'
             )
     active = sum(1 for value in levels.values() if value > 0)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
